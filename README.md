@@ -4,7 +4,7 @@
 
 ## 代表项目
 
-- **[真镜 Truest Lens](https://truestlens.com)**（[产品说明与架构笔记](https://github.com/ailenshen/truest-lens-docs)）：从 0 到 1 独立开发并上线的服装电商批量 AI 商拍 SaaS。采用 Go + PostgreSQL + React，涵盖多模型优先级容灾路由、Plan-and-Execute 生图校验、PostgreSQL `FOR UPDATE SKIP LOCKED` 异步队列、SSE 实时进度与 FIFO 批次额度账本及 Stripe 幂等计费。
+- **[真镜 Truest Lens](https://truestlens.com)**（[产品实测与技术说明](https://github.com/ailenshen/truest-lens-ai-apparel-photography)）：从 0 到 1 独立开发并上线的服装电商批量 AI 商拍 SaaS。采用 Go + PostgreSQL + React，涵盖多模型优先级容灾路由、Plan-and-Execute 生图校验、PostgreSQL `FOR UPDATE SKIP LOCKED` 异步队列、SSE 实时进度与 FIFO 批次额度账本及 Stripe 幂等计费。
 - **[apple-notes-mcp](https://github.com/ailenshen/apple-notes-mcp)**（Swift，18 Stars，已发 npm）：面向 Claude 等 AI 助手的苹果备忘录 MCP 服务，支持原生富文本读写。
 - **[frp · `mcp_stdio` 插件](https://github.com/ailenshen/frp/tree/feature/mcp-stdio-plugin)**（Go）：基于 `frp` 扩展的远程 MCP 协议代理插件，将本地 stdio MCP 子进程转为 Streamable HTTP 远程服务，支持单 worker 无锁调度与重连握手重放。
 
