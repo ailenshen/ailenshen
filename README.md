@@ -22,6 +22,6 @@
 
 目前开放远程 AI 应用 / AI 网关核心研发岗，及阶段性技术架构合作。
 
-- Email: `[待替换为隔离别名邮箱]`
+- Email: [ailen.shen@outlook.com](mailto:ailen.shen@outlook.com)
 - Website: [truestlens.com](https://truestlens.com)
 - LinkedIn: [linkedin.com/in/ailenshen](https://www.linkedin.com/in/ailenshen)
